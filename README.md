@@ -1,3 +1,3 @@
 <H2>Welcome</H2>
 
-Please view my portfolio here: https://shimanga.github.io/Data-Analysis-Portfolio/
+Please view my portfolio here: shimanga.github.io/My-Portfolio/
